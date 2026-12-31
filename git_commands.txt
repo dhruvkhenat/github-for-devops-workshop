@@ -1,0 +1,6 @@
+git init
+git status
+git add "file Name"
+git add .
+git commit -m "added testing files"
+git restore "file name"
