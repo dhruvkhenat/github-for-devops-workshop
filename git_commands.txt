@@ -4,13 +4,9 @@ git add "file Name"
 git add .
 git commit -m "added testing files"
 git restore "file name"
-<<<<<<< HEAD
-
-
-this is some new changes
-=======
-git remote add origin https://github.com/dhruvkhenat/github-for-devops-workshop                                       
+git remote add origin https://github.com/dhruvkhenat/github-for-devops-workshop                    
 git remote -v                                                
 git push -u origin main 
 git push origin main "for push new modified file"
->>>>>>> f5d31e7 (added new commands)
+
+This Is Some New Changes
