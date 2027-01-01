@@ -10,3 +10,6 @@ git push -u origin main
 git push origin main "for push new modified file"
 
 This Is Some New Changes
+git branch
+git switch branch
+git push main "branch name"
