@@ -13,3 +13,4 @@ This Is Some New Changes
 git branch
 git switch branch
 git push main "branch name"
+git fetch origin "for github to local"
